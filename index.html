@@ -3,62 +3,101 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fatin Sadab Sinan</title>
+  <title>Fatin Sadab Sinan | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="header">
-    <h1>Fatin Sadab Sinan</h1>
-    <p>CSE student, cybersecurity learner, AI tool maker</p>
-    <div class="menu">
+
+  <header class="site-header">
+    <a class="brand" href="index.html">Fatin Sadab Sinan</a>
+
+    <nav class="menu">
       <a class="active" href="index.html">Home</a>
-      <a href="#about">About</a>
-      <a href="#interests">Interests</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
       <a href="coxs-bazar.html">Cox's Bazar</a>
       <a href="sylhet.html">Sylhet</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">CSE student, cybersecurity learner, AI tool maker</p>
+        <h1>Building useful tools while learning how systems stay secure.</h1>
+        <p>
+          I am Fatin Sadab Sinan. I like cybersecurity, web design, and making
+          small AI-powered tools that solve practical problems.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="button primary" href="projects.html">View Projects</a>
+          <a class="button" href="contact.html">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="profile-card">
+        <div class="avatar">FS</div>
+        <h2>Fatin Sadab Sinan</h2>
+        <p>Computer Science Student</p>
+        <div class="quick-info">
+          <span>Cybersecurity</span>
+          <span>AI Tools</span>
+          <span>Web Design</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-grid" id="about">
+      <div>
+        <p class="eyebrow">About Me</p>
+        <h2>I am learning by building small, focused projects.</h2>
+      </div>
+      <div class="content-card">
+        <p>
+          I am a Computer Science student interested in cybersecurity and
+          artificial intelligence. I enjoy understanding how websites work,
+          how systems can be protected, and how AI can help automate boring
+          tasks.
+        </p>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-title">
+        <p class="eyebrow">Focus Areas</p>
+        <h2>What I am working on</h2>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Cybersecurity Basics</h3>
+          <p>Learning about safe systems, common risks, and ethical hacking foundations.</p>
+        </div>
+        <div class="card">
+          <h3>AI Tool Making</h3>
+          <p>Building simple tools that use AI to save time and support learning.</p>
+        </div>
+        <div class="card">
+          <h3>Frontend Practice</h3>
+          <p>Practicing HTML, CSS, layout, responsive design, and clean page structure.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Fatin Sadab Sinan</p>
+    <div>
+      <a href="mailto:fatin.sinan@northsouth.edu">Email</a>
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
     </div>
-  </div>
-
-  <div class="hero">
-    <h2>Hello, I am Fatin</h2>
-    <p>
-      I am learning web design. I am interested in cybersecurity and I like
-      making small useful tools with AI.
-    </p>
-  </div>
-
-  <div id="about" class="box">
-    <h2>About Me</h2>
-    <p>
-      My full name is Fatin Sadab Sinan. i am a computer science student.
-      I am learning about websites, cybersecurity, and ai.
-      I am still practicing HTML and CSS.
-    </p>
-  </div>
-
-  <div id="interests" class="box">
-    <h2>My Interests</h2>
-
-    <div class="item">Cybersecurity</div>
-    <div class="item">AI Tools</div>
-    <div class="item">Web Design</div>
-    <div class="item">Problem Solving</div>
-  </div>
-
-  <div class="box">
-    <h2>My Learning Goal</h2>
-    <ul>
-      <li>Practice HTML tags properly.</li>
-      <li>Use CSS selectors, margin, padding, color, and font.</li>
-      <li>Make responsive pages.</li>
-      <li>Build beginner friendly tools in the future.</li>
-    </ul>
-  </div>
-
-  <div class="footer">
-    <p>Email: fatin.sinan@northsouth.edu</p>
-    <p><a href="#">GitHub</a></p>
-  </div>
+  </footer>
 
 </body>
 </html>

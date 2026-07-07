@@ -3,56 +3,82 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sylhet</title>
+  <title>Sylhet | Fatin Sadab Sinan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
-
 <body>
-  <div class="header">
-    <h1>Fatin Sadab Sinan</h1>
-    <p>My simple portfolio website</p>
 
-    <div class="menu">
+  <header class="site-header">
+    <a class="brand" href="index.html">Fatin Sadab Sinan</a>
+
+    <nav class="menu">
       <a href="index.html">Home</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#interests">Interests</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
       <a href="coxs-bazar.html">Cox's Bazar</a>
       <a class="active" href="sylhet.html">Sylhet</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero travel-hero hills">
+      <p class="eyebrow">Favorite Destination</p>
+      <h1>Sylhet</h1>
+      <p>A peaceful place for tea gardens, green hills, rivers, and quiet views.</p>
+    </section>
+
+    <section class="section-grid">
+      <div>
+        <p class="eyebrow">Why I Like It</p>
+        <h2>Sylhet looks calm, green, and refreshing.</h2>
+      </div>
+      <div class="content-card">
+        <p>
+          Sylhet is one of the places I like because of its tea gardens,
+          natural beauty, hills, and rivers. It feels like a good destination
+          for taking photos and spending a quiet day.
+        </p>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-title">
+        <p class="eyebrow">Trip Notes</p>
+        <h2>Things I would enjoy there</h2>
+      </div>
+
+      <div class="cards">
+        <div class="image-card">
+          <img src="https://picsum.photos/seed/tea-garden-view/600/380" alt="Tea garden">
+          <h3>Tea Gardens</h3>
+          <p>Green tea gardens with peaceful walking views.</p>
+        </div>
+        <div class="image-card">
+          <img src="https://picsum.photos/seed/green-hills-trip/600/380" alt="Green hills">
+          <h3>Green Hills</h3>
+          <p>Fresh scenery and quiet natural places.</p>
+        </div>
+        <div class="image-card">
+          <img src="https://picsum.photos/seed/river-day/600/380" alt="River view">
+          <h3>River Views</h3>
+          <p>Beautiful water views and calm surroundings.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Fatin Sadab Sinan</p>
+    <div>
+      <a href="mailto:fatin.sinan@northsouth.edu">Email</a>
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
     </div>
-  </div>
-
-
-
-  <div class="box">
-    <h2>Sylhet</h2>
-    <img src="https://picsum.photos/seed/green-place/800/300" alt="Green place">
-
-    <p>
-      Sylhet is a green and peaceful place in Bangladesh. I like it because of
-      tea gardens, hills, and rivers.
-    </p>
-  </div>
-
-
-
-  <div class="box">
-    <h2>Things I Like</h2>
-
-    <div class="place">Tea gardens</div>
-    <div class="place">Green hills</div>
-    <div class="place">River views</div>
-  </div>
-
-
-
-  <div class="footer">
-    <p>Email: fatin.sinan@example.com</p>
-    <p><a href="#">GitHub</a></p>
-  </div>
+  </footer>
 
 </body>
-
-
-
 </html>
